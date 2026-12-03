@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Mail, Phone, Clock, Send, CheckCircle } from 'lucide-react'
+import { Mail, Phone, Clock, Send, CheckCircle, MapPin } from 'lucide-react'
 import './Contact.css'
 
 const serviceOptions = [
@@ -110,6 +110,20 @@ export default function Contact() {
                   <div>
                     <div className="contact-info__item-label">Working Hours</div>
                     <div className="contact-info__item-value">Mon–Sat, 9AM–6PM IST</div>
+                  </div>
+                </div>
+
+                <div className="contact-info__item">
+                  <div className="icon-box">
+                    <MapPin size={20} />
+                  </div>
+                  <div>
+                    <div className="contact-info__item-label">Address</div>
+                    <div className="contact-info__item-value">
+                      IT SEZ Hill No.3,<br />
+                      AP Innovation Valley,<br />
+                      Andhra Pradesh, India
+                    </div>
                   </div>
                 </div>
               </div>

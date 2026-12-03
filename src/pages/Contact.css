@@ -52,6 +52,7 @@
   font-size: 0.9375rem;
   color: var(--gray-300);
   transition: var(--transition);
+  line-height: 1.65;
 }
 
 a.contact-info__item-value:hover {

@@ -99,8 +99,8 @@ export default function Footer() {
               <li>
                 <span className="footer__contact-icon"><MapPin size={15} /></span>
                 <div>
-                  <small>Coverage</small>
-                  <span>India &amp; International</span>
+                  <small>Address</small>
+                  <span>IT SEZ Hill No.3, AP Innovation Valley, Andhra Pradesh</span>
                 </div>
               </li>
             </ul>
