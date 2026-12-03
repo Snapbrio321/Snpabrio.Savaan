@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Target, Eye, Heart, ArrowRight, CheckCircle2 } from 'lucide-react'
+import { Target, Eye, Heart, ArrowRight, CheckCircle2, Briefcase, Award } from 'lucide-react'
 import './About.css'
 
 const mvv = [
@@ -109,6 +109,37 @@ export default function About() {
                 <p className="mvv-card__text">{text}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Leadership */}
+      <section className="section" style={{ background: 'var(--navy-mid)', borderTop: '1px solid rgba(255,255,255,0.05)', borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
+        <div className="container">
+          <div className="text-center" style={{ marginBottom: 48 }}>
+            <span className="section-label">Our Leadership</span>
+            <h2 className="section-title">The People Behind SnapBrio</h2>
+          </div>
+          <div className="leadership-grid">
+            <div className="leader-card card">
+              <div className="leader-card__avatar">
+                <span>N</span>
+              </div>
+              <div className="leader-card__body">
+                <div className="leader-card__role-badge">
+                  <Award size={14} /> Chairman
+                </div>
+                <h3 className="leader-card__name">Ch. Nookaraju</h3>
+                <p className="leader-card__role">Managing &amp; Operations</p>
+                <div className="leader-card__exp">
+                  <Briefcase size={14} />
+                  <span>8+ Years Experience</span>
+                </div>
+                <p className="leader-card__bio">
+                  With over 8 years of experience in managing and operations, Ch. Nookaraju leads SnapBrio with a focus on delivering exceptional technology solutions and building long-term client relationships. His strategic vision drives the company's growth across India and international markets.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
