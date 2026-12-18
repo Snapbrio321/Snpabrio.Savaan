@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SnapBrio — Keywords Sitemap
+  Purpose : Help Google associate these high-value search terms with snapbrio.savaan.in
+  Target  : Software Development, Website Development, Android/Mobile App Development,
+            Digital Marketing, AI, Cloud, ERP/CRM — India & International
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- ============================================================
+       SOFTWARE DEVELOPMENT KEYWORDS
+  ============================================================ -->
+
+  <!-- Primary -->
+  <url>
+    <loc>https://www.snapbrio.savaan.in/services</loc>
+    <lastmod>2025-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <!-- software development company India -->
+    <!-- software development company Andhra Pradesh -->
+    <!-- custom software development services India -->
+    <!-- software development services for small business -->
+    <!-- affordable software development India -->
+    <!-- best software company in India -->
+    <!-- IT services company India -->
+    <!-- software solutions for business -->
+    <!-- enterprise software development India -->
+    <!-- software development company AP Innovation Valley -->
+  </url>
+
+  <!-- Location-specific -->
+  <url>
+    <loc>https://www.snapbrio.savaan.in/about</loc>
+    <lastmod>2025-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <!-- software development company in Vijayawada -->
+    <!-- software development company in Visakhapatnam -->
+    <!-- software development company in Tirupati -->
+    <!-- IT company AP Innovation Valley -->
+    <!-- software company near me Andhra Pradesh -->
+    <!-- top software companies Andhra Pradesh -->
+    <!-- best IT company in AP -->
+    <!-- software development company in Guntur -->
+    <!-- software development company in Nellore -->
+    <!-- IT services Andhra Pradesh -->
+  </url>
+
+  <!-- Commercial intent -->
+  <url>
+    <loc>https://www.snapbrio.savaan.in/contact</loc>
+    <lastmod>2025-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <!-- hire software developers India -->
+    <!-- software development company near me -->
+    <!-- software development quotation India -->
+    <!-- software development cost India -->
+    <!-- outsource software development India -->
+    <!-- software development agency India -->
+    <!-- software development consultation free -->
+    <!-- get software developed India -->
+    <!-- software development proposal India -->
+    <!-- IT consulting company India -->
+  </url>
+
+  <!-- ============================================================
+       WEBSITE DEVELOPMENT KEYWORDS
+  ============================================================ -->
+
+  <url>
+    <loc>https://www.snapbrio.savaan.in/services</loc>
+    <lastmod>2025-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <!-- website development company India -->
+    <!-- website design and development services -->
+    <!-- professional website development India -->
+    <!-- business website development India -->
+    <!-- website development company Andhra Pradesh -->
+    <!-- responsive website development India -->
+    <!-- website development for small business India -->
+    <!-- affordable website development India -->
+    <!-- ecommerce website development India -->
+    <!-- corporate website development India -->
+    <!-- website development company Vijayawada -->
+    <!-- website development company Visakhapatnam -->
+    <!-- website development company Tirupati -->
+    <!-- best website development company India 2025 -->
+    <!-- how much does website development cost in India -->
+    <!-- WordPress website development India -->
+    <!-- React website development India -->
+    <!-- Next.js website development India -->
+    <!-- landing page development India -->
+    <!-- web application development India -->
+  </url>
+
+  <!-- ============================================================
+       ANDROID & MOBILE APP DEVELOPMENT KEYWORDS
+  ============================================================ -->
+
+  <url>
+    <loc>https://www.snapbrio.savaan.in/services</loc>
+    <lastmod>2025-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <!-- Android app development company India -->
+    <!-- Android app development Andhra Pradesh -->
+    <!-- Android app development Vijayawada -->
+    <!-- mobile app development company India -->
+    <!-- mobile app development Andhra Pradesh -->
+    <!-- iOS app development India -->
+    <!-- Flutter app development India -->
+    <!-- Flutter app development company India -->
+    <!-- React Native app development India -->
+    <!-- cross platform app development India -->
+    <!-- mobile app development cost India -->
+    <!-- hire Android developer India -->
+    <!-- mobile app development for small business India -->
+    <!-- best mobile app development company India 2025 -->
+    <!-- Android app development company Hyderabad -->
+    <!-- Kotlin app development India -->
+    <!-- mobile app development services India -->
+    <!-- build Android app for my business India -->
+    <!-- iOS Android app development India -->
+    <!-- progressive web app development India -->
+  </url>
+
+  <!-- ============================================================
+       AI & MACHINE LEARNING KEYWORDS
+  ============================================================ -->
+
+  <url>
+    <loc>https://www.snapbrio.savaan.in/blog/ai-in-business-software-2025</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <!-- AI development company India -->
+    <!-- artificial intelligence development India -->
+    <!-- machine learning development India -->
+    <!-- AI chatbot development India -->
+    <!-- AI solutions for business India -->
+    <!-- predictive analytics software India -->
+    <!-- AI automation India -->
+    <!-- business AI development India -->
+    <!-- AI development company Andhra Pradesh -->
+    <!-- machine learning company India -->
+    <!-- AI software development services -->
+    <!-- deep learning development India -->
+    <!-- NLP development India -->
+    <!-- AI consulting India -->
+    <!-- generative AI development India -->
+  </url>
+
+  <!-- ============================================================
+       DIGITAL MARKETING KEYWORDS
+  ============================================================ -->
+
+  <url>
+    <loc>https://www.snapbrio.savaan.in/blog/digital-marketing-strategy-india-2025</loc>
+    <lastmod>2025-11-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <!-- digital marketing company India -->
+    <!-- digital marketing services India -->
+    <!-- SEO company India -->
+    <!-- SEO services Andhra Pradesh -->
+    <!-- SEO company Vijayawada -->
+    <!-- Google Ads agency India -->
+    <!-- social media marketing India -->
+    <!-- content marketing India -->
+    <!-- online marketing services India -->
+    <!-- digital marketing agency Andhra Pradesh -->
+    <!-- search engine optimization India -->
+    <!-- local SEO India -->
+    <!-- digital marketing for small business India -->
+    <!-- best digital marketing company India 2025 -->
+    <!-- PPC agency India -->
+    <!-- Instagram marketing India -->
+    <!-- LinkedIn marketing India -->
+    <!-- email marketing services India -->
+    <!-- digital marketing consultant India -->
+    <!-- website SEO optimization India -->
+  </url>
+
+  <!-- ============================================================
+       E-COMMERCE DEVELOPMENT KEYWORDS
+  ============================================================ -->
+
+  <url>
+    <loc>https://www.snapbrio.savaan.in/blog/ecommerce-website-development-guide-2025</loc>
+    <lastmod>2025-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <!-- ecommerce website development India -->
+    <!-- online store development India -->
+    <!-- ecommerce development company India -->
+    <!-- build online store India -->
+    <!-- Shopify development India -->
+    <!-- WooCommerce development India -->
+    <!-- ecommerce website development Andhra Pradesh -->
+    <!-- Razorpay integration India -->
+    <!-- multi vendor marketplace development India -->
+    <!-- ecommerce platform development India -->
+    <!-- online shopping website development India -->
+    <!-- B2B ecommerce development India -->
+    <!-- D2C website development India -->
+    <!-- payment gateway integration India -->
+    <!-- ecommerce app development India -->
+  </url>
+
+  <!-- ============================================================
+       CLOUD COMPUTING & DEVOPS KEYWORDS
+  ============================================================ -->
+
+  <url>
+    <loc>https://www.snapbrio.savaan.in/blog/cloud-computing-for-businesses-india-2025</loc>
+    <lastmod>2025-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <!-- cloud computing services India -->
+    <!-- AWS services India -->
+    <!-- Google Cloud India -->
+    <!-- cloud migration India -->
+    <!-- cloud hosting India -->
+    <!-- DevOps company India -->
+    <!-- DevOps services India -->
+    <!-- CI CD pipeline India -->
+    <!-- cloud infrastructure India -->
+    <!-- Docker Kubernetes India -->
+    <!-- cloud consulting India -->
+    <!-- AWS deployment India -->
+    <!-- cloud computing for small business India -->
+    <!-- managed cloud services India -->
+    <!-- serverless development India -->
+  </url>
+
+  <!-- ============================================================
+       ERP & CRM DEVELOPMENT KEYWORDS
+  ============================================================ -->
+
+  <url>
+    <loc>https://www.snapbrio.savaan.in/blog/erp-crm-software-development-guide-2025</loc>
+    <lastmod>2025-10-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <!-- ERP software development India -->
+    <!-- custom ERP development India -->
+    <!-- CRM software development India -->
+    <!-- custom CRM India -->
+    <!-- ERP development company India -->
+    <!-- business management software India -->
+    <!-- enterprise resource planning India -->
+    <!-- ERP development Andhra Pradesh -->
+    <!-- CRM development company India -->
+    <!-- inventory management software India -->
+    <!-- HR management software India -->
+    <!-- accounting software development India -->
+    <!-- ERP for manufacturing India -->
+    <!-- workflow automation software India -->
+    <!-- business automation software India -->
+  </url>
+
+  <!-- ============================================================
+       WEB TECHNOLOGIES KEYWORDS
+  ============================================================ -->
+
+  <url>
+    <loc>https://www.snapbrio.savaan.in/technologies</loc>
+    <lastmod>2025-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <!-- React development company India -->
+    <!-- Next.js development India -->
+    <!-- Node.js development India -->
+    <!-- Python development company India -->
+    <!-- full stack development India -->
+    <!-- MEAN stack development India -->
+    <!-- MERN stack development India -->
+    <!-- Java development company India -->
+    <!-- PHP development India -->
+    <!-- PostgreSQL development India -->
+    <!-- MongoDB development India -->
+    <!-- TypeScript development India -->
+    <!-- GraphQL development India -->
+    <!-- REST API development India -->
+    <!-- microservices development India -->
+  </url>
+
+  <!-- ============================================================
+       INDUSTRY-SPECIFIC KEYWORDS
+  ============================================================ -->
+
+  <url>
+    <loc>https://www.snapbrio.savaan.in/industries</loc>
+    <lastmod>2025-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <!-- healthcare software development India -->
+    <!-- hospital management software India -->
+    <!-- education software development India -->
+    <!-- LMS development India -->
+    <!-- fintech software development India -->
+    <!-- logistics software development India -->
+    <!-- fleet management software India -->
+    <!-- retail software development India -->
+    <!-- manufacturing software development India -->
+    <!-- real estate software development India -->
+    <!-- hotel management software India -->
+    <!-- restaurant management software India -->
+    <!-- NGO software development India -->
+    <!-- startup software development India -->
+    <!-- software for small business India -->
+  </url>
+
+  <!-- ============================================================
+       PORTFOLIO & CASE STUDIES
+  ============================================================ -->
+
+  <url>
+    <loc>https://www.snapbrio.savaan.in/portfolio</loc>
+    <lastmod>2025-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <!-- software development portfolio India -->
+    <!-- web development portfolio India -->
+    <!-- app development case studies India -->
+    <!-- IT company portfolio Andhra Pradesh -->
+    <!-- software projects India -->
+    <!-- completed software projects India -->
+    <!-- software development examples India -->
+    <!-- web development examples India -->
+    <!-- app development examples India -->
+    <!-- IT company case studies India -->
+  </url>
+
+</urlset>

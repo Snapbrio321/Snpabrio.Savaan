@@ -3,8 +3,9 @@ Allow: /
 
 # Sitemaps
 Sitemap: https://www.snapbrio.savaan.in/sitemap.xml
+Sitemap: https://www.snapbrio.savaan.in/keywords.xml
 
-# Disallow admin/private paths (none currently, but good practice)
+# Disallow private paths
 Disallow: /api/
 Disallow: /.env
 Disallow: /node_modules/
