@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://www.snapbrio.savaan.in/sitemap.xml
+
+# Disallow admin/private paths (none currently, but good practice)
+Disallow: /api/
+Disallow: /.env
+Disallow: /node_modules/
